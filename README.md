@@ -1,2 +1,2 @@
 # todo-list
-Basic to-do list script in Python.
+Basic to-do list in Python.
