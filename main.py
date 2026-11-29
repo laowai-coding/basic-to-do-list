@@ -1,10 +1,14 @@
 # TO-DO LIST
 
 tasks = []
-with open("doc.txt", "r") as f:
-    lines = f.readlines()
-    for line in lines:
-        tasks.append(line[:-1])
+
+try:
+    with open("doc.txt", "r") as f:
+        lines = f.readlines()
+        for line in lines:
+            tasks.append(line[:-1])
+except FileNotFoundError:
+    print("\n\x1b[32m-------- New file created. --------\x1b[0m")
 
 def add_task():    
     while True:
