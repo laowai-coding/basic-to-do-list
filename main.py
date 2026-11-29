@@ -1,7 +1,5 @@
 # TO-DO LIST
 
-from time import sleep
-
 tasks = []
 with open("doc.txt", "r") as f:
     lines = f.readlines()
@@ -12,8 +10,7 @@ def add_task():
     while True:
         new_task = input("\nPlease add a new task (Enter 0 to finish):\n> ")
         if new_task == "0":
-            print("\n\x1b[31mReturning to main menu...\x1b[0m")
-            sleep(2)
+            print("\n\x1b[31mBack to main menu.\x1b[0m")
             break
         elif new_task == "":
             print("Please enter a new task you wish to add.")
@@ -39,8 +36,7 @@ def delete_task():
                 print(f"\nChoose a valid number (Between 1 and {len(tasks)}).")
                 continue
             elif del_index == 0:
-                print("\n\x1b[31mReturning to main menu...\x1b[0m")
-                sleep(2)
+                print("\n\x1b[31mBack to main menu.\x1b[0m")
                 break
             else:
                 deleted_task = tasks.pop(abs(del_index)-1)
